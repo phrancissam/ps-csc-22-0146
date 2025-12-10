@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+  <title> Table Scene</title>
+</head>
+<body>
+  <a-scene>
+    
+    <a-sky color="#87CEEB"></a-sky>
+    
+    <!-- Ground -->
+    <a-plane position="0 0 0" rotation="-90 0 0" width="20" height="20" color="#90EE90"></a-plane>
+    
+    <!-- Sun -->
+    <a-sphere position="5 8 -5" radius="1" color="#FFD700" light="type: point; intensity: 0.8; distance: 50"></a-sphere>
+    
+    <!-- Table -->
+    <!-- Table top -->
+    <a-box position="0 0.75 -2" width="2" height="0.1" depth="1.5" color="#8B4513"></a-box>
+    <!-- Table legs -->
+    <a-cylinder position="-0.85 0.35 -1.35" radius="0.05" height="0.7" color="#654321"></a-cylinder>
+    <a-cylinder position="0.85 0.35 -1.35" radius="0.05" height="0.7" color="#654321"></a-cylinder>
+    <a-cylinder position="-0.85 0.35 -2.65" radius="0.05" height="0.7" color="#654321"></a-cylinder>
+    <a-cylinder position="0.85 0.35 -2.65" radius="0.05" height="0.7" color="#654321"></a-cylinder>
+    
+    
+    <!-- Seat -->
+    <a-box position="-0.7 0.5 -0.8" width="0.5" height="0.05" depth="0.5" color="#A0522D"></a-box>
+    <!-- Back rest -->
+    <a-box position="-0.7 0.8 -1.02" width="0.5" height="0.6" depth="0.05" color="#A0522D"></a-box>
+    <!-- Legs -->
+    <a-cylinder position="-0.85 0.25 -0.65" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    <a-cylinder position="-0.55 0.25 -0.65" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    <a-cylinder position="-0.85 0.25 -0.95" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    <a-cylinder position="-0.55 0.25 -0.95" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    
+   
+    <!-- Seat -->
+    <a-box position="0.7 0.5 -3.2" width="0.5" height="0.05" depth="0.5" color="#A0522D"></a-box>
+    <!-- Back rest -->
+    <a-box position="0.7 0.8 -2.98" width="0.5" height="0.6" depth="0.05" color="#A0522D"></a-box>
+    <!-- Legs -->
+    <a-cylinder position="0.85 0.25 -3.05" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    <a-cylinder position="0.55 0.25 -3.05" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    <a-cylinder position="0.85 0.25 -3.35" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    <a-cylinder position="0.55 0.25 -3.35" radius="0.03" height="0.5" color="#654321"></a-cylinder>
+    
+    <!-- Milo Tin (cylindrical, green) -->
+    <a-cylinder position="-0.4 0.95 -2" radius="0.12" height="0.4" color="#2E7D32"></a-cylinder>
+    <a-text value="MILO" position="-0.4 0.95 -1.87" scale="0.3 0.3 0.3" align="center" color="#FFD700"></a-text>
+    
+    <!-- Milk Tin (cylindrical, white/blue) -->
+    <a-cylinder position="0.3 0.95 -2" radius="0.12" height="0.4" color="#E3F2FD"></a-cylinder>
+    <a-text value="MILK" position="0.3 0.95 -1.87" scale="0.3 0.3 0.3" align="center" color="#1976D2"></a-text>
+    
+    <!-- Cup 1 -->
+    <a-cylinder position="-0.5 0.85 -1.6" radius="0.08" height="0.2" color="#FFFFFF"></a-cylinder>
+    <!-- Handle -->
+    <a-torus position="-0.42 0.85 -1.6" radius="0.06" radius-tubular="0.015" rotation="0 0 90" color="#FFFFFF"></a-torus>
+    
+    <!-- Cup 2 -->
+    <a-cylinder position="0.5 0.85 -2.3" radius="0.08" height="0.2" color="#FFFFFF"></a-cylinder>
+    <!-- Handle -->
+    <a-torus position="0.58 0.85 -2.3" radius="0.06" radius-tubular="0.015" rotation="0 0 90" color="#FFFFFF"></a-torus>
+    
+    <!-- Ambient light -->
+    <a-light type="ambient" color="#BBB"></a-light>
+    
+    <!-- Directional light (sun) -->
+    <a-light type="directional" position="2 4 1" intensity="0.5"></a-light>
+    
+    <!-- Camera -->
+    <a-entity position="0 1.6 1" rotation="0 0 0">
+      <a-camera look-controls wasd-controls></a-camera>
+    </a-entity>
+  </a-scene>
+</body>
+</html>
